@@ -1,6 +1,14 @@
 # Ativar rewrite engine
 RewriteEngine On
 
+# Permitir acesso direto a arquivos na pasta public
+RewriteCond %{REQUEST_URI} ^/DRM/public/
+RewriteRule ^(.*)$ - [L]
+
+# Permitir acesso direto a arquivos de teste e debug
+RewriteCond %{REQUEST_URI} ^/DRM/(test_|debug_|migrate_|quick_test)
+RewriteRule ^(.*)$ - [L]
+
 # Redirecionar todas as requisições para index.php (exceto arquivos existentes)
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

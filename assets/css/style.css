@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
+
 :root {
     --background: theme('colors.background.light');
     --text: theme('colors.text.light');

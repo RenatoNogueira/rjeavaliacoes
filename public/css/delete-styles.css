@@ -1,0 +1,89 @@
+/* Estilos específicos para funcionalidade de exclusão */
+
+/* Botão de exclusão com hover suave */
+.btn-delete {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2);
+}
+
+.btn-delete:hover {
+    background: linear-gradient(135deg, #c82333, #a71e2a);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* Links de exclusão em listas */
+.delete-link {
+    color: #dc3545;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.delete-link:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #a71e2a;
+    text-decoration: none;
+}
+
+/* Card de confirmação de exclusão */
+.delete-confirmation-card {
+    border-top: 4px solid #dc3545;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Animação para alertas de aviso */
+.alert-warning {
+    border-left: 4px solid #ffc107;
+    background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+    animation: pulse-warning 2s infinite;
+}
+
+@keyframes pulse-warning {
+    0%, 100% { 
+        border-left-color: #ffc107; 
+    }
+    50% { 
+        border-left-color: #ffca2c; 
+    }
+}
+
+/* Info box com animação sutil */
+.alert-info {
+    border-left: 4px solid #0dcaf0;
+    background: linear-gradient(135deg, #d1ecf1, #b8daff);
+}
+
+/* Header de perigo */
+.card-header.bg-danger {
+    background: linear-gradient(135deg, #dc3545, #c82333) !important;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Ícone de aviso com animação */
+.warning-icon {
+    animation: shake 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(2px); }
+}
+
+/* Botões responsivos */
+@media (max-width: 768px) {
+    .btn-delete,
+    .delete-link {
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+    
+    .delete-confirmation-card {
+        margin: 10px;
+    }
+}

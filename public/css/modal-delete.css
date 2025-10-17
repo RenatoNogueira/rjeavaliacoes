@@ -1,0 +1,27 @@
+/* Estilos específicos para o modal de exclusão com Tailwind CSS */
+
+/* Animação personalizada para o modal */
+@keyframes modalSlideIn {
+    from {
+        transform: translateY(-20px) scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+#deleteClientModal:not(.hidden) #modalContent {
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+/* Efeito de hover suave nos botões de exclusão */
+[data-delete-client] {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+[data-delete-client]:hover {
+    transform: translateY(-1px);
+}

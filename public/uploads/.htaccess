@@ -1,0 +1,24 @@
+# Permitir acesso a imagens
+<Files "*.jpg">
+    Require all granted
+</Files>
+
+<Files "*.jpeg">
+    Require all granted
+</Files>
+
+<Files "*.png">
+    Require all granted
+</Files>
+
+<Files "*.gif">
+    Require all granted
+</Files>
+
+# Negar acesso a arquivos PHP por segurança
+<Files "*.php">
+    Require all denied
+</Files>
+
+# Negar listagem de diretório
+Options -Indexes
